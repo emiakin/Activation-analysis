@@ -1,2 +1,2 @@
-# kabir-sales-analysis
+# activation-analysis
 my first Data Analytics Assignment
